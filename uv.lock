@@ -195,7 +195,7 @@ wheels = [
 
 [[package]]
 name = "meshcore"
-version = "2.3.19"
+version = "2.3.22"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "bleak" },
@@ -203,9 +203,9 @@ dependencies = [
     { name = "pycryptodome" },
     { name = "pyserial-asyncio-fast" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e1/48/a26ec7525a685e87a53f647b34af391de7e8c0d8f69010ea6347fff62dba/meshcore-2.3.19.tar.gz", hash = "sha256:44576b0fdc26355452ec265ff1b08d2932634766b6c98cb74263c0dfcad5dbe3", size = 110346, upload-time = "2026-11-11T18:28:57.252Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/73/cf/192e87ad06b0d13bbc37eb368b6fb72aa0cc98ffabc21f6eff1f17151ced/meshcore-2.3.22.tar.gz", hash = "sha256:771886e5c25cb5ea973f4f975957e73e96f4329fbca1eb3916fac57c13335010", size = 126057, upload-time = "2026-11-29T18:40:25.934Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6e/89/dfae8a6b37ab20c4a67354f04e789e83187142e25059dda6eaaa20f5c407/meshcore-2.3.19-py3-none-any.whl", hash = "sha256:d636a847631501404e7d2026d41e8190274ad12caf3962138020250c9ff45000", size = 67524, upload-time = "2026-11-11T18:28:56Z" },
+    { url = "https://files.pythonhosted.org/packages/c4/3b/705e066582ba27e9a6e1f920e581bc979a4c87beef59fc695e5320b9cfa4/meshcore-2.3.22-py3-none-any.whl", hash = "sha256:b140eb4e4a7967040ec55f248d1ebc745007aa4a74cd28e049b41f5609cf0ba7", size = 74024, upload-time = "2026-11-29T18:40:24.42Z" },
 ]
 
 [[package]]
